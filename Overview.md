@@ -1,7 +1,10 @@
-# Project name: Step Bet
+# Project name: 
 
+Step Bet
 
-## Purpose: Provide a high-level overview of the project, including its goals and objectives.
+## Purpose:
+
+Provide a high-level overview of the project, including its goals and objectives.
 
 ## Brief description:
 
