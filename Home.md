@@ -3,25 +3,25 @@
 ## A. Overview
 
 ### Project Name:
-**Fitness Casino**
+**Step Bet**
 
 ### Purpose:
-The Fitness Casino app is a gamified fitness platform that incentivizes physical activity by converting user activity data, like calories burned, into in-game tokens. These tokens allow users to play casino-style games, blending fitness goals with a fun, rewarding experience.
+The Step Bet app is a gamified fitness platform that incentivizes physical activity by converting user activity data, like steps taken, into in-game tokens. These tokens allow users to play casino-style games, blending fitness goals with a fun, rewarding experience.
 
 ### Brief Description:
-The app encourages fitness through rewards, competition, and customization. By integrating with third-party apps like Strava to sync fitness data, Fitness Casino offers a unique approach to combining fitness and gaming.
+The app encourages fitness through risk, reward, and competition. Fitness Casino offers a unique approach to combining fitness and gaming.
 
 ### Main Features:
 - **Token System**: Earn tokens based on physical activity to play games.
-- **Casino Games**: Use tokens in games like Blackjack.
+- **Casino Games**: Use tokens in games like Blackjack, Plinko, and Mines.
 - **Community Challenges & Leaderboards**: Participate in challenges and compare scores.
-- **Rewards & Customization**: Customize an avatar and a personal vault; luxury tax for high-value items.
+- **Rewards & Customization**: Unlock ranks, titles, and a personal vault.
 - **Analytics & A/B Testing**: Monitor user engagement and run retention experiments.
 
 ### Technologies Used:
 - **Frontend**: Dart/Flutter, FlutterFlow
-- **Backend**: Firebase (Firestore, Analytics, Cloud Functions)
-- **Integrations**: Strava API for fitness data syncing
+- **Backend**: Firebase (Firestore, Analytics, Cloud Functions), Github, Github Pages, Netlify
+- **Integrations**: Games coded in Javascript, Svelte, Matter-js, Tailwind-CSS, HTML, CSS
 
 ---
 
@@ -37,16 +37,16 @@ _(Placeholder for Diagram)_
 - **Framework**: Flutter, developed through FlutterFlow
 - **Main Components**:
   - **Home Screen**: Access leaderboards, challenges, and games
-  - **Game Screens**: Blackjack with token betting
+  - **Game Screens**: Blackjack, Plinko, and Mines with token betting
   - **Rewards Page**: Cosmetic items and luxury tax details
   - **Authentication**: Firebase Authentication for user management
 
 ### Backend Architecture:
 - **Server**: Firebase, using Firestore for database management
-- **Database**: Firestore, with collections for users, tokens, challenges, leaderboards, and rewards
+- **Database**: Firestore, with collections for users, tokens, bets, leaderboards, and rewards
 - **Third-Party Services**:
-  - **Strava API**: Syncs fitness data like calories burned
-  - **Firebase Analytics**: Tracks user interactions and custom events
+ - **Github, Github Pages, Netlify**: Hosts and stores game code and data.
+ - **Firebase Analytics**: Tracks user interactions and custom events
 
 ---
 
@@ -75,8 +75,8 @@ _(Placeholder for Database Diagram)_
 - **Users**: User details, preferences, and activity data
 - **Tokens**: Tracks tokens earned and spent
 - **Challenges**: Daily, weekly, and monthly challenges
-- **Leaderboards**: Weekly and monthly leaderboards for calories burned and tokens earned
-- **Rewards**: Customization options and purchased items
+- **Leaderboards**: Weekly and monthly leaderboards for steps taken and tokens earned
+- **Rewards**: Ranks/Titles, Vault Value
 
 ### Fields and Data Types:
 - **Users**: { name: string, email: string, tokens: integer, activityStats: map }
@@ -119,41 +119,11 @@ Tracks user engagement based on the HEART framework: Happiness, Engagement, Adop
 ### Purpose:
 Documents API endpoints and cloud functions used in the app.
 
-### API Endpoints:
-- **Strava API Integration**: Syncs activity data (calories burned, distance).
-- **Cloud Functions**:
-  - `syncActivityData()`: Syncs fitness data from Strava.
-  - `calculateRewards()`: Converts calories burned into tokens.
 
-### Request and Response Formats:
-- **Strava API** (GET): `/strava/activities`  
-  Request: `{ headers: { "Authorization": "Bearer [token]" } }`  
-  Response: `{ "calories": "integer", "distance": "integer" }`
 
 ### Authentication:
-OAuth 2.0 for Strava integration, managed through Firebase Authentication.
 
 ---
 
 ## G. Backend Services
 
-### Purpose:
-Details backend services for authentication, cloud functions, and analytics.
-
-### Authentication:
-- **Method**: Email/Password and Google Authentication via Firebase.
-- **Custom Rules**: Access restrictions based on user roles.
-
-### Cloud Functions:
-- `syncActivityData()`: Triggered daily to update user stats.
-- `calculateRewards()`: Converts synced data into tokens.
-- `applyLuxuryTax()`: Applies periodic tax on high-value items.
-
-### Database Security:
-Firestore rules limit read/write permissions based on roles.
-
-### Metrics/Analytics:
-Custom Firebase Analytics events track user interactions with challenges and rewards.
-
-### Remote Configuration:
-Used for A/B testing configurations, like toggling leaderboard features.
