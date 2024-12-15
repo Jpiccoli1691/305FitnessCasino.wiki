@@ -1,7 +1,5 @@
 # Backend Services
 
-## Purpose
-
 Detail the configuration and usage of various services integrated into Step Bet.
 
 ## Authentication
