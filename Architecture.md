@@ -6,7 +6,7 @@ Details the structure and components of the Step Bet app, both frontend and back
 
 ## Architecture Diagram
 
-![Step Bet Architecture Diagram](images/architecture.png)
+<img src="img/Step_Bet_Flowchart.png" alt="Step Bet Architecture">
 
 ## Frontend Architecture
 
