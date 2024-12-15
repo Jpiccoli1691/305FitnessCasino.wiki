@@ -74,4 +74,4 @@ Step Bet revolutionizes fitness motivation by implementing a token-based reward 
 ### Development Tools
 * GitHub for version control
 * Custom cloud functions for secure game state management
-* Local and page-state management for token handling
+* Local and page-state variable management for token handling
