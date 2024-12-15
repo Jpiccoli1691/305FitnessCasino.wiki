@@ -7,7 +7,6 @@ Documents the Firestore database structure used in Step Bet, detailing the colle
 ## Collections and Documents
 
 ### Users Collection
-* **Document ID**: `{uid}`
 * **Fields**:
     * `email`: String
     * `display_name`: String
@@ -26,7 +25,6 @@ Documents the Firestore database structure used in Step Bet, detailing the colle
     * `total_bet_amount`: Integer
 
 ### UserFeedback Collection
-* **Document ID**: Auto-generated
 * **Fields**:
     * `satisfaction`: Double
     * `easeOfUse`: Double
@@ -35,7 +33,6 @@ Documents the Firestore database structure used in Step Bet, detailing the colle
     * `user`: Doc Reference (users)
 
 ### Steps Collection
-* **Document ID**: Auto-generated
 * **Fields**:
     * `event_time`: DateTime
     * `user`: Doc Reference (users)
