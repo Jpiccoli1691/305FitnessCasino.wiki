@@ -24,7 +24,7 @@ Step Bet revolutionizes fitness motivation by implementing a token-based reward 
 
 ### Gaming Platform
 
-* Blackjack: Web-based implementation using Matter.js
+* Blackjack: Web-based implementation using Javascript
 * Plinko: Web-based physics game using Matter.js
 * Mines: Native implementation within FlutterFlow
 
