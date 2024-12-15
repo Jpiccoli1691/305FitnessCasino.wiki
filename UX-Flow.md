@@ -1,29 +1,78 @@
 # UX Flow
 
-## Purpose
-
 Details the navigation and interaction patterns within Step Bet, showing the NavBar as the primary navigation method for main pages and the interconnection between frontend components and backend services.
+
+## Sign In/Sign Up Page
+
+### Sign In
+
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/Login_StepBet.png?raw=true" width="300">
+
+### Sign Up
+
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/SignUp_StepBet.png?raw=true" width="300">
 
 ## Navigation Structure
 
 ### Primary Navigation (NavBar)
+
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/navBar_StepBet.png?raw=true">
+
 * Account
 * Home (Casino Games)
-* LeaderBoard
-* Challenges
+* Leaderboard
 * Vault
+* Challenges
+
+## Account Page
+
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/myAccount_StepBet.png?raw=true" width="300">
 
 ### Account Page Navigation
-* Profile Page
-* Manual Step Entry Page
 
-### Home Page Navigation (Casino Games)
-* Blackjack
-* Plinko
-* Mines
+* #### Account Options Page
+
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/AccountOptions_StepBet.png?raw=true" width="300">
+
+* #### Profile Page
+
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/Profile_StepBet.png?raw=true" width="300">
+
+* #### Manual Step Entry Page
+
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/StepEntry_StepBet.png?raw=true" width="300">
+
+## Home Page (Casino Games)
+
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/HomePage_StepBet.png?raw=true" width="300">
+
+### Home Page Navigation
+
+* ### Blackjack
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/Blackjack_StepBet.png?raw=true" width="300">
+
+* ### Plinko
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/Plinko_StepBet.png?raw=true" width="300">
+
+* ### Mines
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/Mines_StepBet.png?raw=true" width="300">
+
+## Leaderboard Page
+
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/Leaderboard_StepBet.png?raw=true" width="300">
+
+## Community Challenge Page
+
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/CommunityChallenge_StepBet.png?raw=true" width="300">
+
+## Vault Page
+
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/TreasureVault_StepBet.png?raw=true" width="300">
 
 ### Session Flow
 * Start → Sign Up/Sign In → Account
+* Account → Home → Casino Game
+* Account → Leaderboard → Vault → Community Challenge
 * Home → User Feedback → End
 
 ## Component Integration
@@ -74,7 +123,12 @@ Details the navigation and interaction patterns within Step Bet, showing the Nav
     * User interaction processing
 
 ## Screen Flow Diagram
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/UI_Flow.png?raw=true" width="1200">
 
-![Step Bet Flow Diagram](images/flow_diagram.png)
+## Wireframe
+
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/wireFrame1_StepBet.png?raw=true" width="1200">
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/wireFrame2_StepBet.png?raw=true" width="1200">
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/wireFrame3_StepBet.png?raw=true" width="1200" height="500">
 
 [Back to Top](#ux-flow)
