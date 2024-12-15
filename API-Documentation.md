@@ -5,7 +5,7 @@
 ### Purpose
 Details the Firebase Cloud Functions used in Step Bet for managing game transactions, token balances, and vault updates.
 
-### handleCashOutPlinko
+## **handleCashOutPlinko Function**
 **Purpose**: Processes token cashout from Plinko game and updates user statistics
 
 **Request Format**:
@@ -30,7 +30,7 @@ Details the Firebase Cloud Functions used in Step Bet for managing game transact
 * Validates required parameters
 * Returns 500 status on processing failure
 
-### handleCashout (Blackjack)
+## **handleCashout (Blackjack) Function**
 Purpose: Processes token cashout from Blackjack game and updates user statistics
 Request Format:
 ```javascript
@@ -54,7 +54,7 @@ Request Format:
 * Validates required parameters
 * Returns 500 status on processing failure
 
-### updateUserVault
+## **updateUserVault Function**
 Purpose: Updates user's vault value and token balance
 Request Format:
 
