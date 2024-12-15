@@ -1,21 +1,63 @@
-## Purpose:
+# Backend Services
 
-Detail the configuration and usage of various services integrated into the app.
+## Purpose
 
-## Authentication.
+Detail the configuration and usage of various services integrated into Step Bet.
 
-Configuration and usage of Authentication, including the authentication method(s) used (e.g. email/password, Google, Facebook, etc) any custom rules or integrations
+## Authentication
 
-## Cloud Functions:
+### Configuration
+* Firebase Authentication implementation
+* Email/password authentication method
+* User session management
+* Secure token handling
 
-Overview of Cloud Functions used, their triggers, code, code documentation, and deployment
+### Usage
+* User registration and login
+* Session persistence
+* Secure route protection
+* Profile data management
+
+## Cloud Functions
+
+### handleCashOutPlinko
+* Processes Plinko game cashouts
+* Updates user token balance
+* Records betting statistics
+* CORS enabled for web integration
+
+### handleCashout (Blackjack)
+* Manages Blackjack game cashouts
+* Updates user token balance
+* Tracks betting history
+* CORS enabled for web integration
+
+### updateUserVault
+* Handles vault deposits
+* Updates token balances
+* Manages vault values
+* Includes error logging
 
 ## Database Security
 
-Describe database security rules and how/where they are set.
+### Security Rules
+* User-level data protection
+* Write validation
+* Read access control
+* Authentication requirements
 
 ## Metrics/Analytics
 
-Describe how all metrics are collected referring to specific services on the backend (e.g. Firebase Analytics).
+### Firebase Analytics Integration
+* User activity tracking
+* Game performance monitoring
+* Feature usage statistics
+* Error rate tracking
 
-## Remote Configuration: If Remote Configuration is used with your app, then describe the configurations controlled by it and the typical instances in which a component would be updated.
+### Data Collection
+* Step conversion tracking
+* Game participation rates
+* Token transaction monitoring
+* User engagement metrics
+
+[Back to Top](#backend-services)
