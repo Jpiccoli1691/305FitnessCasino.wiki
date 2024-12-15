@@ -36,6 +36,11 @@ Detail the configuration and usage of various services integrated into Step Bet.
 * Manages vault values
 * Includes error logging
 
+## Web Hosting
+* GitHub Pages Configuration for Blackjack and Vault
+* Netlify Configuration for Plinko
+* CORS Configuration
+
 ## Database Security
 
 ### Security Rules
@@ -51,11 +56,6 @@ Detail the configuration and usage of various services integrated into Step Bet.
 * Game performance monitoring
 * Feature usage statistics
 * Error rate tracking
-
-### Web Hosting
-* GitHub Pages Configuration for Blackjack and Vault
-* Netlify Configuration for Plinko
-* CORS Configuration
 
 ### Data Collection
 * Step conversion tracking
