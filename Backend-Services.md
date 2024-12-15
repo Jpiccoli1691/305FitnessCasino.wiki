@@ -52,6 +52,11 @@ Detail the configuration and usage of various services integrated into Step Bet.
 * Feature usage statistics
 * Error rate tracking
 
+### Web Hosting
+* GitHub Pages Configuration for Blackjack and Vault
+* Netlify Configuration for Plinko
+* CORS Configuration
+
 ### Data Collection
 * Step conversion tracking
 * Game participation rates
