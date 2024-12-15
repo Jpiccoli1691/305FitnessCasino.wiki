@@ -30,15 +30,15 @@ Details the navigation and interaction patterns within Step Bet, showing the Nav
 
 ### Account Page Navigation
 
-* #### Account Options Page
+* ### Account Options Page
 
 <img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/AccountOptions_StepBet.png?raw=true" width="300">
 
-* #### Profile Page
+* ### Profile Page
 
 <img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/Profile_StepBet.png?raw=true" width="300">
 
-* #### Manual Step Entry Page
+* ### Manual Step Entry Page
 
 <img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/StepEntry_StepBet.png?raw=true" width="300">
 
