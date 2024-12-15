@@ -1,7 +1,10 @@
-# Project name
+# Overview
 
-**Step Bet**
+## Project Name
 
+### **Step Bet**
+
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/STEPBETLauncherIcon.jpg?raw=true" width="300">
 
 
 ## Purpose
