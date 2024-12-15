@@ -2,7 +2,6 @@
 
 ## Cloud Functions Documentation
 
-### Purpose
 Details the Firebase Cloud Functions used in Step Bet for managing game transactions, token balances, and vault updates.
 
 ## **handleCashOutPlinko Function**
