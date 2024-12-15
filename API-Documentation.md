@@ -1,16 +1,104 @@
-## Purpose:
+# Backend Services
 
-Document the Web APIs and your own cloud functions used by the app, including endpoints, request methods, and data formats.
+## Cloud Functions Documentation
 
-## API Endpoints:
+### Purpose
+Details the Firebase Cloud Functions used in Step Bet for managing game transactions, token balances, and vault updates.
 
-List of API endpoints with descriptions of their purpose.
+### handleCashOutPlinko
+**Purpose**: Processes token cashout from Plinko game and updates user statistics
 
-## Request and Response Formats:
+**Request Format**:
+```javascript
+{
+    "uid": "string",         // User ID
+    "finalBalance": number,  // Final token balance
+    "betsPlaced": number,   // Number of bets made
+    "totalBetAmount": number // Total amount bet
+}
+```
 
-Details of the expected request and response formats, including headers, parameters, and body content. If JSON is used, 
-then provide the JSON schema.
+#### Operation:
 
-## Authentication:
+* Updates user's token count
+* Marks Plinko cashout status
+* Updates betting statistics
+* Implements CORS for web game integration
 
-Description of any authentication mechanisms used (e.g. API keys and how they are managed).
+#### Error Handling:
+
+* Validates required parameters
+* Returns 500 status on processing failure
+
+### handleCashout (Blackjack)
+Purpose: Processes token cashout from Blackjack game and updates user statistics
+Request Format:
+```javascript
+{
+    "uid": "string",         // User ID
+    "finalBalance": number,  // Final token balance
+    "betsPlaced": number,   // Number of bets made
+    "totalBetAmount": number // Total amount bet
+}
+```
+
+### Operation:
+
+* Updates user's token count
+* Marks Blackjack cashout status
+* Updates betting statistics
+* Implements CORS for web game integration
+
+#### Error Handling:
+
+* Validates required parameters
+* Returns 500 status on processing failure
+
+### updateUserVault
+Purpose: Updates user's vault value and token balance
+Request Format:
+
+```javascript 
+{
+    "uid": "string",         // User ID
+    "finalBalance": number,  // Updated token balance
+    "vaultValue": number    // New vault value
+}
+```
+
+#### Operation:
+
+* Updates user's token balance
+* Updates vault value
+* Implements CORS for web integration
+* Includes detailed logging
+
+#### Error Handling:
+
+* Validates required parameters
+* Logs detailed error information
+* Returns 500 status on processing failure
+
+### Common Features
+#### Security
+
+* All functions implement CORS protection
+* Required parameter validation
+* Firebase Authentication integration
+
+### Response Format
+```javascript 
+// Success
+{
+    "success": true
+}
+
+// Error
+{
+    "error": "error message"
+}
+Error Codes
+
+200: Success
+500: Processing Error
+```
