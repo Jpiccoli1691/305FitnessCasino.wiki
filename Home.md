@@ -40,6 +40,7 @@ Step Bet revolutionizes fitness motivation by implementing a token-based reward 
 ### Achievement System
 * Personal vault for token deposits
 * Rank/title progression based on vault value
+* Unlockable Profile Pictures based on vault value
 * Community challenges with completion rewards
 * Top 5 leaderboard rankings across multiple categories
 
