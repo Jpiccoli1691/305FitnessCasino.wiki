@@ -1,7 +1,5 @@
 # Architecture
 
-## Purpose
-
 Details the structure and components of the Step Bet app, both frontend and backend.
 
 ## Architecture Diagram
