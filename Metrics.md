@@ -1,6 +1,7 @@
 ## **HEART Framework Google Slide:**
 
 [HEART FRAMEWORK](https://docs.google.com/presentation/d/16w8DEZ-3e3qy0Nrw4grn8-tGn9Tece7CmrrVDgjw2YM/edit#slide=id.g30e22f2fd56_0_0)
+![HEART Framework](https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/HEART%20Framework.png)
 
 # Metrics
 
