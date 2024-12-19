@@ -123,7 +123,7 @@ Details the navigation and interaction patterns within Step Bet, showing the Nav
     * User interaction processing
 
 ## Screen Flow Diagram
-<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/UI_Flow.png?raw=true" width="1200">
+<img src="https://github.com/Jpiccoli1691/305FitnessCasino/blob/main/img/pageFlow_StepBet(1).png" width="1200">
 
 ## Wireframe
 
